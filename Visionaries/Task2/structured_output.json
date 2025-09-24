@@ -1,0 +1,234 @@
+{
+  "singlephase": {
+    "singlephasesinglechannel": [
+      {
+        "device_id": "plugF0BF1C",
+        "voltage": 225.58,
+        "current": 0.28,
+        "power": 36.91,
+        "activity": false,
+        "timestamp": "2025-07-28T19:14:00.111111"
+      },
+      {
+        "device_id": "plugF0BF23",
+        "voltage": 225.02,
+        "current": 0.08,
+        "power": 2.74,
+        "activity": false,
+        "timestamp": "2025-07-28T19:14:00.111111"
+      },
+      {
+        "device_id": "plugF0BF1C",
+        "voltage": 225.21,
+        "current": 0.29,
+        "power": 78.34,
+        "activity": false,
+        "timestamp": "2025-07-28T19:14:00.111111"
+      },
+      {
+        "device_id": "plugF0BF23",
+        "voltage": 223.94,
+        "current": 0.09,
+        "power": 2.96,
+        "activity": false,
+        "timestamp": "2025-07-28T19:14:00.111111"
+      },
+      {
+        "device_id": "plugF0BF1C",
+        "voltage": 225.29,
+        "current": 1.21,
+        "power": 47.92,
+        "activity": false,
+        "timestamp": "2025-07-28T19:14:00.111111"
+      },
+      {
+        "device_id": "plugF0BF23",
+        "voltage": 222.66,
+        "current": 0.08,
+        "power": 2.77,
+        "activity": false,
+        "timestamp": "2025-07-28T19:14:00.111111"
+      },
+      {
+        "device_id": "plugF0BF1C",
+        "voltage": 224.74,
+        "current": 0.27,
+        "power": 37.17,
+        "activity": false,
+        "timestamp": "2025-07-28T19:14:00.111111"
+      },
+      {
+        "device_id": "plugF0BF23",
+        "voltage": 222.41,
+        "current": 0.08,
+        "power": 2.88,
+        "activity": false,
+        "timestamp": "2025-07-28T19:14:00.111111"
+      },
+      {
+        "device_id": "plugF0BF1C",
+        "voltage": 218.44,
+        "current": 0.06,
+        "power": 6.76,
+        "activity": true,
+        "timestamp": "2025-07-28T19:14:00.111111"
+      }
+    ],
+    "singlephasefourchannel": [
+      {
+        "device_id": "BTB4ChannelF0BF33",
+        "voltage": 224.74,
+        "current": 0.27,
+        "power": 37.17,
+        "timestamp": "2025-07-28T19:14:00.111111"
+      },
+      {
+        "device_id": "BTB4ChannelF0BF33",
+        "voltage": 222.41,
+        "current": 0.08,
+        "power": 2.88,
+        "timestamp": "2025-07-28T19:14:00.111111"
+      },
+      {
+        "device_id": "BTB4ChannelF0BF33",
+        "voltage": 218.44,
+        "current": 0.06,
+        "power": 6.76,
+        "timestamp": "2025-07-28T19:14:00.111111"
+      }
+    ],
+    "singlephaseeightchannel": [
+      {
+        "device_id": "BTB8ChannelF0BF33",
+        "voltage": 224.74,
+        "current": 0.27,
+        "power": 37.17,
+        "timestamp": "2025-07-28T19:14:00.111111"
+      },
+      {
+        "device_id": "BTB8ChannelF0BF33",
+        "voltage": 222.41,
+        "current": 0.08,
+        "power": 2.88,
+        "timestamp": "2025-07-28T19:14:00.111111"
+      },
+      {
+        "device_id": "BTB8ChannelF0BF33",
+        "voltage": 218.44,
+        "current": 0.06,
+        "power": 6.76,
+        "timestamp": "2025-07-28T19:14:00.111111"
+      }
+    ],
+    "singlephasetwelvechannel": [
+      {
+        "device_id": "BTB12ChannelF0BF33",
+        "voltage": 224.74,
+        "current": 0.27,
+        "power": 37.17,
+        "timestamp": "2025-07-28T19:14:00.111111"
+      },
+      {
+        "device_id": "BTB12ChannelF0BF33",
+        "voltage": 222.41,
+        "current": 0.08,
+        "power": 2.88,
+        "timestamp": "2025-07-28T19:14:00.111111"
+      },
+      {
+        "device_id": "BTB12ChannelF0BF33",
+        "voltage": 218.44,
+        "current": 0.06,
+        "power": 6.76,
+        "timestamp": "2025-07-28T19:14:00.111111"
+      }
+    ]
+  },
+  "threephase": [
+    {
+      "device_id": "861192075430424",
+      "voltage1": 288.29,
+      "voltage2": 22.09,
+      "voltage3": 0.0,
+      "current1": 0.0,
+      "current2": 0.0,
+      "current3": 0.0,
+      "power1": 2.39,
+      "power2": 4.19,
+      "loadstatus": 1,
+      "timestamp": "2025-07-28T19:14:00.111111"
+    },
+    {
+      "device_id": "861192075430424",
+      "voltage1": 288.29,
+      "voltage2": 22.09,
+      "voltage3": 0.0,
+      "current1": 0.0,
+      "current2": 0.0,
+      "current3": 0.0,
+      "power1": 2.39,
+      "power2": 4.19,
+      "loadstatus": 1,
+      "timestamp": "2025-07-28T19:14:00.111111"
+    },
+    {
+      "device_id": "861192075430424",
+      "voltage1": 288.29,
+      "voltage2": 22.09,
+      "voltage3": 0.0,
+      "current1": 0.0,
+      "current2": 0.0,
+      "current3": 0.0,
+      "power1": 2.39,
+      "power2": 4.19,
+      "loadstatus": 1,
+      "timestamp": "2025-07-28T19:14:00.111111"
+    },
+    {
+      "device_id": "861192075430424",
+      "voltage1": 288.29,
+      "voltage2": 22.09,
+      "voltage3": 0.0,
+      "current1": 0.0,
+      "current2": 0.0,
+      "current3": 0.0,
+      "power1": 2.39,
+      "power2": 4.19,
+      "loadstatus": 1,
+      "timestamp": "2025-07-28T19:14:00.111111"
+    },
+    {
+      "device_id": "861192075430424",
+      "voltage1": 288.29,
+      "voltage2": 22.09,
+      "voltage3": 0.0,
+      "current1": 0.0,
+      "current2": 0.0,
+      "current3": 0.0,
+      "power1": 2.39,
+      "power2": 4.19,
+      "loadstatus": 1,
+      "timestamp": "2025-07-28T19:14:00.111111"
+    },
+    {
+      "device_id": "861192075430424",
+      "voltage1": 288.29,
+      "voltage2": 22.09,
+      "voltage3": 0.0,
+      "current1": 0.0,
+      "current2": 0.0,
+      "current3": 0.0,
+      "power1": 2.39,
+      "power2": 4.19,
+      "loadstatus": 1,
+      "timestamp": "2025-07-28T19:14:00.111111"
+    }
+  ],
+  "attendancesystem": [
+    {
+      "device_id": "237747338616073",
+      "timestamp": "2025-07-28T19:14:00.111111"
+    }
+  ],
+  "otherdevices": []
+}
